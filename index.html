@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5efe2">
+
+  <title>EricSpencer.us / design-skill · Issue № 01</title>
+  <meta name="description" content="A single-page editorial rendition of dev.ericspencer.us, produced by a small stack of Claude Code design skills.">
+  <meta name="author" content="Eric Spencer">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EricSpencer.us / design-skill · Issue № 01">
+  <meta property="og:description" content="Eric Spencer's dev site, rendered as an issue.">
+  <meta property="og:url" content="https://ericspencer.us/design-skill/">
+  <meta property="og:image" content="https://dev.ericspencer.us/images/avatar.jpeg">
+  <meta property="og:site_name" content="EricSpencer.us">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="canonical" href="https://ericspencer.us/design-skill/">
+  <link rel="icon" href="https://dev.ericspencer.us/favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <aside class="scroll-rule" aria-hidden="true"><span class="scroll-rule__fill"></span></aside>
+
+  <header class="masthead" role="banner">
+    <div class="masthead__row">
+      <a class="masthead__title" href="./" aria-label="EricSpencer.us / design-skill">
+        <span class="masthead__title-script">EricSpencer.us</span>
+        <span class="masthead__title-sep" aria-hidden="true">/</span>
+        <span class="masthead__title-tag">design-skill</span>
+      </a>
+      <div class="masthead__meta">
+        <span class="masthead__issue">Issue № 01</span>
+        <span class="masthead__dot" aria-hidden="true">·</span>
+        <time class="masthead__date" datetime="2026-05-21">21 May 2026</time>
+      </div>
+    </div>
+    <div class="masthead__kicker">A specimen page.</div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="hero" aria-labelledby="hero-headline">
+      <p class="hero__kicker">From the editor</p>
+      <h1 class="hero__headline" id="hero-headline" data-split>
+        Eric Spencer&rsquo;s dev site, <em class="hero__keyword">rendered</em> as an issue.
+      </h1>
+      <p class="hero__subhead">
+        A single-page edition produced by a small stack of design skills (<span class="hero__skill">impeccable</span>, <span class="hero__skill">motion-dev</span>, and <span class="hero__skill">21st-dev</span>), in conversation with <a class="hero__link" href="https://github.com/Nutlope/hallmark" rel="noopener">Nutlope/hallmark</a>.
+      </p>
+      <div class="hero__byline">
+        <span>Set by Claude Opus 4.7</span>
+        <span class="hero__byline-dot" aria-hidden="true">·</span>
+        <a href="mailto:eric@ericspencer.us" class="hero__byline-link">eric@ericspencer.us</a>
+        <span class="hero__byline-dot" aria-hidden="true">·</span>
+        <a href="https://github.com/EricSpencer00" class="hero__byline-link" rel="noopener">github.com/EricSpencer00</a>
+      </div>
+    </section>
+
+    <section class="section section--work" id="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <span class="section__number" data-counter="1">№ 01</span>
+        <h2 class="section__title" id="work-title" data-reveal>Featured work</h2>
+        <p class="section__lead" data-reveal>Three projects in long form. A compiled language for embedded systems, a formally verified puzzle, and a Mac app that does one thing.</p>
+      </div>
+
+      <article class="project project--right" id="project-resilient">
+        <div class="project__meta">
+          <span class="project__index">Work № 01</span>
+          <span class="project__date">May 2026</span>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title" data-reveal><a href="https://github.com/EricSpencer00/Resilient" rel="noopener">Resilient</a></h3>
+          <p class="project__lede">
+            A statically-typed compiled language for safety-critical embedded systems. Z3-verified contracts; self-healing runtime blocks; no_std runtime that ships to Cortex-M, RISC-V, and bare metal.
+          </p>
+          <ul class="project__tags">
+            <li>Rust</li>
+            <li>Formal Methods</li>
+            <li>Z3</li>
+            <li>Embedded</li>
+          </ul>
+        </div>
+        <a class="project__plate" href="https://github.com/EricSpencer00/Resilient" rel="noopener" aria-label="Open the Resilient repository on GitHub">
+          <img src="https://dev.ericspencer.us/previews/resilient.jpg" alt="" loading="lazy" decoding="async">
+        </a>
+      </article>
+
+      <article class="project project--left" id="project-rubix">
+        <div class="project__meta">
+          <span class="project__index">Work № 02</span>
+          <span class="project__date">May 2026</span>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title" data-reveal><a href="https://github.com/EricSpencer00/rubix-snake-puzzle" rel="noopener">Rubik&rsquo;s Snake, formally verified</a></h3>
+          <p class="project__lede">
+            Coq (Rocq) and TLA+ specifications of the Rubik&rsquo;s Snake state space. 4<sup>23</sup> configurations, formally enumerated and checked.
+          </p>
+          <ul class="project__tags">
+            <li>Coq</li>
+            <li>TLA+</li>
+            <li>Formal Methods</li>
+          </ul>
+        </div>
+        <a class="project__plate" href="https://github.com/EricSpencer00/rubix-snake-puzzle" rel="noopener" aria-label="Open the Rubik's Snake puzzle repository on GitHub">
+          <div class="project__plate-placeholder" aria-hidden="true">
+            <span class="project__plate-glyph">4<sup>23</sup></span>
+            <span class="project__plate-caption">configurations</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="project project--right" id="project-tunes2tube">
+        <div class="project__meta">
+          <span class="project__index">Work № 03</span>
+          <span class="project__date">May 2026</span>
+        </div>
+        <div class="project__body">
+          <h3 class="project__title" data-reveal><a href="https://github.com/EricSpencer00/tunes2tube-mac" rel="noopener">tunes2tube</a></h3>
+          <p class="project__lede">
+            A local macOS app: drop a cover image and audio files in, get back MP3s with the cover embedded as ID3v2 artwork. No account; no upload; runs entirely on-device.
+          </p>
+          <ul class="project__tags">
+            <li>Swift</li>
+            <li>SwiftUI</li>
+            <li>macOS</li>
+          </ul>
+        </div>
+        <a class="project__plate" href="https://github.com/EricSpencer00/tunes2tube-mac" rel="noopener" aria-label="Open the tunes2tube repository on GitHub">
+          <div class="project__plate-placeholder project__plate-placeholder--dark" aria-hidden="true">
+            <span class="project__plate-glyph project__plate-glyph--mono">ID3v2</span>
+            <span class="project__plate-caption">embedded artwork</span>
+          </div>
+        </a>
+      </article>
+    </section>
+
+    <section class="section section--studio" id="studio" aria-labelledby="studio-title">
+      <div class="section__head">
+        <span class="section__number" data-counter="2">№ 02</span>
+        <h2 class="section__title" id="studio-title" data-reveal>Studio</h2>
+        <p class="section__lead" data-reveal>FROM AMERICA LLC is the parent of three shipping products. All four exist because something on the App Store, the storebuilder market, or the brokerage app market wasn&rsquo;t doing what was needed.</p>
+      </div>
+
+      <div class="studio-grid">
+        <a class="studio-card studio-card--parent" href="https://fromamerica-llc.com/" rel="noopener">
+          <span class="studio-card__tag">Parent studio</span>
+          <h3 class="studio-card__title">FROM AMERICA <small>LLC</small></h3>
+          <p class="studio-card__lede">
+            An independent software studio. Small, subscription-free tools, built entirely in the United States.
+          </p>
+          <span class="studio-card__url">fromamerica-llc.com</span>
+        </a>
+
+        <a class="studio-card" href="https://picai.us" rel="noopener">
+          <span class="studio-card__tag">Product</span>
+          <h3 class="studio-card__title">Picaius</h3>
+          <p class="studio-card__lede">
+            A photo editing app built because nothing on the App Store was doing what we wanted.
+          </p>
+          <span class="studio-card__url">picai.us</span>
+        </a>
+
+        <a class="studio-card" href="https://instxnt.xyz" rel="noopener">
+          <span class="studio-card__tag">Product</span>
+          <h3 class="studio-card__title">instxnt.xyz</h3>
+          <p class="studio-card__lede">
+            No-code eCommerce storefronts that aren&rsquo;t hidden behind a monthly subscription.
+          </p>
+          <span class="studio-card__url">instxnt.xyz</span>
+        </a>
+
+        <a class="studio-card" href="https://stockgenie.app" rel="noopener">
+          <span class="studio-card__tag">Product</span>
+          <h3 class="studio-card__title">Stock Genie</h3>
+          <p class="studio-card__lede">
+            A lightweight, AI-assisted stock analysis and portfolio companion for hobby traders.
+          </p>
+          <span class="studio-card__url">stockgenie.app</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section section--cv" id="curriculum" aria-labelledby="cv-title">
+      <div class="section__head">
+        <span class="section__number" data-counter="3">№ 03</span>
+        <h2 class="section__title" id="cv-title" data-reveal>Curriculum</h2>
+        <p class="section__lead" data-reveal>Founder, researcher, technician, caddie. Roles compressed by recency.</p>
+      </div>
+
+      <div class="cv">
+        <div class="cv-cluster">
+          <h3 class="cv-cluster__title">Current</h3>
+          <ol class="cv-list" reversed>
+            <li class="cv-entry cv-entry--featured">
+              <span class="cv-entry__dates">Mar 2026 &rarr; now</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Founder, <span class="cv-entry__org">Picaius</span></h4>
+                <p class="cv-entry__note">Owns product from concept to ship: UX, image pipeline, distribution. Released under FROM AMERICA LLC at <a href="https://picai.us" rel="noopener">picai.us</a>.</p>
+              </div>
+            </li>
+            <li class="cv-entry cv-entry--featured">
+              <span class="cv-entry__dates">Dec 2025 &rarr; now</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Founder, <span class="cv-entry__org">instxnt.xyz</span></h4>
+                <p class="cv-entry__note">No-code storefront builder for creators and small businesses. Designed and shipped the visual builder, storefront rendering, and deployment pipeline.</p>
+              </div>
+            </li>
+            <li class="cv-entry cv-entry--featured">
+              <span class="cv-entry__dates">Oct 2025 &rarr; now</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Founder, <span class="cv-entry__org">Stock Genie</span></h4>
+                <p class="cv-entry__note">AI-assisted stock analysis aimed at hobby traders. Shipped the iOS client and the marketing site at <a href="https://stockgenie.app" rel="noopener">stockgenie.app</a>.</p>
+              </div>
+            </li>
+            <li class="cv-entry cv-entry--featured">
+              <span class="cv-entry__dates">Oct 2025 &rarr; now</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Founder, <span class="cv-entry__org">FROM AMERICA LLC</span></h4>
+                <p class="cv-entry__note">Independent studio. Product direction, engineering, design, deployment, and customer support across every app in the portfolio. Runs on commodity infrastructure so apps stay subscription-free.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Aug 2025 &rarr; now</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Researcher, <span class="cv-entry__org">ai4fm at Loyola</span></h4>
+                <p class="cv-entry__note">Co-author papers on TLA+; fine-tune open-source LLMs for formal methods work at <a href="https://ai4fm.cs.luc.edu" rel="noopener">ai4fm.cs.luc.edu</a>. Designed the ai4fm logo.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Aug 2025 &rarr; now</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">ITS Service Desk Technician, <span class="cv-entry__org">Loyola University Chicago</span></h4>
+                <p class="cv-entry__note">Resolves 50+ tickets weekly. Uses Azure and BI tools for identity verification and access provisioning.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="cv-cluster">
+          <h3 class="cv-cluster__title">2024 &rarr; 2025</h3>
+          <ol class="cv-list cv-list--compact">
+            <li class="cv-entry">
+              <span class="cv-entry__dates">May 2025 &rarr; Aug 2025</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Software Engineering Intern, <span class="cv-entry__org">CCC Intelligent Solutions</span></h4>
+                <p class="cv-entry__note">Full-stack work on the company&rsquo;s B2B SaaS portal. Built an interactive claims dashboard in Vue.js and Spring Boot. RESTful APIs; agile practice; deployment monitoring via Kibana and GitHub Actions.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">May 2025</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Software Engineer, <span class="cv-entry__org">Loyola CS Department</span></h4>
+                <p class="cv-entry__note">Built a web-based microwave demonstration in Spring Boot and Vaadin to visualize TLA+ state changes. Design to delivery in two weeks.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Jan 2025 &rarr; May 2025</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Software Engineering Intern, <span class="cv-entry__org">EpiFinder Medical Solutions</span></h4>
+                <p class="cv-entry__note">Automated backend workflows in Google Apps Script: time-tracking, file access, lead generation. Cut request response time from hours to seconds; reduced manual work by ~99%.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Aug 2024 &rarr; May 2025</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Vice President of Technology, <span class="cv-entry__org">Loyola AI Club</span></h4>
+                <p class="cv-entry__note">Coordinated semester-long technical projects. Organized workshops and mentored members on practical AI work.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="cv-cluster">
+          <h3 class="cv-cluster__title">Earlier</h3>
+          <ol class="cv-list cv-list--compact">
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Jul 2024 &rarr; May 2025</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">ITS Service Desk Technician, <span class="cv-entry__org">Loyola University Chicago</span></h4>
+                <p class="cv-entry__note">Frontline support and access management. 50+ tickets per week.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">May 2024 &rarr; Dec 2024</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">IT Chair, <span class="cv-entry__org">Alpha Kappa Psi</span></h4>
+                <p class="cv-entry__note">Managed the chapter&rsquo;s Squarespace site. Designed member-list pages and front-page content.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Mar 2024</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Jr. AI Prompt Engineer, <span class="cv-entry__org">Unchained AI</span></h4>
+                <p class="cv-entry__note">Iterated prompts for GPT-4 to meet specific output criteria. Diagnosed incorrect outputs; modified inputs and workflows.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Apr 2023 &rarr; Aug 2023</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Undergraduate Research Assistant, <span class="cv-entry__org">Loyola University Chicago</span></h4>
+                <p class="cv-entry__note">AI interpretability study analyzing ChatGPT&rsquo;s handling of advanced Java concepts.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Jan 2020 &rarr; Dec 2021</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Seller, <span class="cv-entry__org">Grailed</span></h4>
+                <p class="cv-entry__note">Sold 50+ items above retail. Market analysis, product sourcing, customer communication. 4.8-star satisfaction rating.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Apr 2017 &rarr; Aug 2024</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Honor Caddie, <span class="cv-entry__org">Oak Park Country Club</span></h4>
+                <p class="cv-entry__note">Seven seasons. Carried bags, read greens, supported four-ball groups on the course.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="cv-cluster cv-cluster--edu">
+          <h3 class="cv-cluster__title">Education</h3>
+          <ol class="cv-list cv-list--compact">
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Aug 2022 &rarr; May 2026</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">B.S. Computer Science, <span class="cv-entry__org">Loyola University Chicago</span></h4>
+                <p class="cv-entry__note">Information Systems minor. Dean&rsquo;s List (Fall 2023, Spring 2024, Fall 2024, Spring 2025). Presidential Scholarship; Mulcahy Scholar for Research.</p>
+              </div>
+            </li>
+            <li class="cv-entry">
+              <span class="cv-entry__dates">Aug 2018 &rarr; May 2022</span>
+              <div class="cv-entry__body">
+                <h4 class="cv-entry__role">Diploma, <span class="cv-entry__org">Fenwick High School</span></h4>
+                <p class="cv-entry__note">Oak Park, IL.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+      <div class="section__head">
+        <span class="section__number" data-counter="4">№ 04</span>
+        <h2 class="section__title" id="about-title" data-reveal>About</h2>
+      </div>
+
+      <div class="about">
+        <p class="about__lede" data-reveal>
+          Eric Spencer is a founder and AI researcher based in Chicago. CS graduate, Loyola University Chicago, May 2026.
+        </p>
+        <ul class="about__points">
+          <li>Runs FROM AMERICA LLC and ships products under it: instxnt.xyz, Stock Genie, Picaius.</li>
+          <li>Researches at ai4fm on TLA+ and fine-tuning open-source LLMs for formal methods.</li>
+          <li>Tries to make at least one large project a month; contributes to open source on GitHub daily.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="colophon" id="colophon">
+    <div class="colophon__inner">
+      <div class="colophon__row">
+        <div class="colophon__block">
+          <p class="colophon__label">Set in</p>
+          <p class="colophon__value"><a href="https://fonts.google.com/specimen/Fraunces" rel="noopener">Fraunces</a> and <a href="https://fonts.google.com/specimen/Inter" rel="noopener">Inter</a>.</p>
+        </div>
+        <div class="colophon__block">
+          <p class="colophon__label">Built with</p>
+          <p class="colophon__value">Hand-written HTML, CSS, and JavaScript. Animation by <a href="https://motion.dev" rel="noopener">Motion</a>.</p>
+        </div>
+        <div class="colophon__block">
+          <p class="colophon__label">Hosted on</p>
+          <p class="colophon__value">GitHub Pages. <a href="https://github.com/EricSpencer00/design-skill" rel="noopener">Source</a>.</p>
+        </div>
+        <div class="colophon__block">
+          <p class="colophon__label">Produced by</p>
+          <p class="colophon__value">Claude Opus 4.7 inside Claude Code, using the <em>impeccable</em>, <em>motion-dev</em>, and <em>21st-dev</em> skills, in conversation with <a href="https://github.com/Nutlope/hallmark" rel="noopener">Nutlope/hallmark</a>.</p>
+        </div>
+      </div>
+      <div class="colophon__sign">
+        <span>&copy; 2026 Eric Spencer.</span>
+        <span class="colophon__sign-sep" aria-hidden="true">·</span>
+        <a href="https://ericspencer.us">ericspencer.us</a>
+        <span class="colophon__sign-sep" aria-hidden="true">·</span>
+        <a href="https://dev.ericspencer.us">dev.ericspencer.us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./motion.js"></script>
+</body>
+</html>
